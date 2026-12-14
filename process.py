@@ -45,6 +45,7 @@ NC = "\033[0m"
 # in the publication repo.
 # ---------------------------------------------------------------------------
 WG_WORKGROUP_NAMES = {
+    "aauth": {"AAuth"},
     "authzen": {"OpenID AuthZEN"},
     "connect": {"connect", "OpenID Connect", "OpenID Connect A/B",
                 "OpenID Connect Working Group"},
